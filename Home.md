@@ -1,3 +1,14 @@
-Welcome to the PLoK wiki!
+# Welcome to the PLoK wiki!
+
+## STEP1
+1. [[振返り]]
+1. [[短いフィードバックサイクル]]
+
+## STEP2
+
+## 共通
+[[パターン記述のひな形]]
+
+
 
 このトップページは、パターンカタログのIndexとして使用する予定です。
